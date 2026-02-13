@@ -1,0 +1,1 @@
+#write a funcion digti that  input and return   of digit of that number 
